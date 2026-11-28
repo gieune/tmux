@@ -1,0 +1,3 @@
+# plugins are installed by tpm on first launch
+plugins/*
+!plugins/evergarden-tmux/
